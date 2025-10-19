@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+
+.footerEspaco {
+    margin: 20px 0px;
+}
+
+.footerContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footerDivisor {
+    border: 0;
+    border-top: 1px solid #000;
+    margin: 0;
+}
+
+.footerLinks {
+    padding-top: 15px;
+    display: flex; 
+    flex-direction: column;
+    align-items: center; 
+}
+
+.footerIcones {
+    display: flex; 
+    gap: 20px; 
+    align-items: center; 
+    margin-top: 5px; 
+}
+
+.footerSiteFeito {
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 600;
+}
+
+.footerImagem {
+    height: 60px;
+    width: 60px;
+}
+
+.footerCopyright {
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 500;
+}

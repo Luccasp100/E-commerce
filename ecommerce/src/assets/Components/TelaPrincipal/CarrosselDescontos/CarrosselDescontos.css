@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+
+.conteinerDesconto {
+    overflow: hidden; 
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #302C4A;
+    color: #ffffff;
+    padding: 20px 0px;
+    margin: 0px 70px;
+    height: 1.5em;
+}
+
+.textoDesconto {
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    
+    /* Posição inicial relativa, importante para o translateY */
+    position: absolute; 
+    
+    /* Garante que o texto ocupe toda a largura do contêiner */
+    width: 100%; 
+    text-align: center;
+}
+
+@keyframes slideUp {
+    /* O texto começa 100% abaixo do contêiner (invisível, vindo de baixo) */
+    0% {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    
+    /* O texto fica visível na posição central */
+    10% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+    /* O texto permanece na posição central pela maior parte do tempo */
+    90% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    
+    /* O texto sai do contêiner para cima (invisível, saindo para cima) */
+    100% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+}
+
+/* --- Aplicação da Animação --- */
+.animation-slide-up {
+    /* O tempo deve ser o mesmo do timer JS (3s) para que o movimento e a troca sejam sincronizados. */
+    animation: slideUp 3s ease-in-out forwards; 
+}

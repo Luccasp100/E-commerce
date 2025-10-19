@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+
+.produtoDivisorContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    background-color: #8A819F;
+    margin:  55px 0px;
+    padding: 30px 0px 35px 0px;
+}
+
+.imagemProdutoDivisor {
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    right: 15rem;
+}
+
+.produtoDivisor {
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+
+}
+
+.produtoDivisorOferta {
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}

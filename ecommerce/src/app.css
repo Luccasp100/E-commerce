@@ -1,0 +1,11 @@
+* {
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+}
+
+.login-screen-container{
+    padding: 30px 0px;
+    display: flex;
+    justify-content: center;
+}
